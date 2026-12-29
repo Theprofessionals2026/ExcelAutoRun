@@ -1,7 +1,7 @@
 {
   "mode": "tail_incremental",
-  "scan_start_page": 99,
-  "last_page_checked": 200,
+  "scan_start_page": 166,
+  "last_page_checked": 267,
   "pages_checked_count": 102,
   "new_candidates_found": 0,
   "new_candidates_saved": 0,
@@ -15,5 +15,5 @@
   "total_pages_at_run": 6840,
   "records_saved": 0,
   "seen_ids_total": 203853,
-  "last_run_utc": "2026-12-29T14:30:59.782450Z"
+  "last_run_utc": "2026-12-29T21:44:57.987998Z"
 }
